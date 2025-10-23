@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Drácula - Libro de Terror</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+  <body>
+    <main id="tarjeta">
+      <!-- Solo la imagen visible -->
+      <div class="receta-item">
+        <img src="img1.png" alt="Portada del libro Drácula" id="img-libro" onclick="mostrarReceta('info-libro')">
+      </div>
+
+<!-- Tarjeta (información completa, oculta al inicio) -->
+      <div id="info-libro" class="info-receta">
+        <div class="receta-contenido">
+          <h1>Drácula</h1>
+
+          <h3>Resumen:</h3>
+          <p>
+            “Drácula” (1897), escrita por <strong>Bram Stoker</strong>, narra la lucha entre un grupo
+            de personas y el misterioso conde Drácula, un vampiro que busca propagar su maldición.
+            Es una obra clave del terror gótico, llena de atmósfera oscura y misterio.
+          </p>
+
+          <h3>Datos del libro:</h3>
+          <ul>
+            <li>Autor: Bram Stoker</li>
+            <li>Año de publicación: 1897</li>
+            <li>Género: Terror gótico</li>
+            <li>País: Reino Unido</li>
+          </ul>
+
+          <h3>Reflexión:</h3>
+          <p>
+            “Drácula” no solo es una historia de miedo, sino una metáfora sobre el deseo,
+            el poder y la corrupción del alma humana. Su figura sigue viva más de un siglo después.
+          </p>
+
+          <div class="receta-imagen">
+            <img src="img1.png" alt="Portada de Drácula">
+          </div>
+
+          <button class="boton-cerrar" onclick="cerrarReceta('info-libro')">Cerrar</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="Eejecucion.js"></script>
+  </body>
+</html>
